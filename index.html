@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Landing page premium com scrollytelling em canvas para JBL PartyBox."
+    />
+    <title>JBL PartyBox | Engineering Reveal</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="product-nav" aria-label="Navegacao principal">
+      <a class="brand-lockup" href="#overview" aria-label="JBL PartyBox">
+        <span class="brand-mark">JBL</span>
+        <span>PartyBox</span>
+      </a>
+
+      <div class="nav-links" aria-label="Secoes">
+        <button type="button" data-scroll-target="0.02">Overview</button>
+        <button type="button" data-scroll-target="0.28">Technology</button>
+        <button type="button" data-scroll-target="0.58">Sound</button>
+        <button type="button" data-scroll-target="1.02">Specs</button>
+        <button type="button" data-scroll-target="1.22">Buy</button>
+      </div>
+
+      <button class="nav-cta" type="button" data-scroll-target="0.94">
+        Experimente
+      </button>
+    </nav>
+
+    <main>
+      <section class="scrolly" id="overview" aria-label="JBL PartyBox reveal">
+        <div class="sticky-stage">
+          <canvas id="product-canvas" aria-label="JBL PartyBox em sequencia tecnica"></canvas>
+
+          <div class="ambient ambient-blue" aria-hidden="true"></div>
+          <div class="ambient ambient-cyan" aria-hidden="true"></div>
+          <div class="scanline-grid" aria-hidden="true"></div>
+
+          <div class="loading-state" id="loading-state" aria-live="polite">
+            <span></span>
+          </div>
+
+          <div class="frame-meter" aria-hidden="true">
+            <span>01</span>
+            <div class="meter-track">
+              <i id="meter-progress"></i>
+            </div>
+            <span>120</span>
+          </div>
+
+          <article class="story-layer" aria-label="Narrativa do produto">
+            <section class="story-scene scene-center" data-start="0" data-end="0.16">
+              <p class="eyebrow">JBL PartyBox</p>
+              <h1>JBL PartyBox</h1>
+              <p>
+                Som que ocupa o espaco. Uma revelacao cinematografica de
+                potencia, luz e engenharia acustica em um corpo desenhado para
+                a noite.
+              </p>
+            </section>
+
+            <section class="story-scene scene-left" data-start="0.14" data-end="0.42">
+              <p class="eyebrow">Engineering Reveal</p>
+              <h2>Precisao projetada para impacto.</h2>
+              <p>
+                Drivers de alta excursao, camaras reforcadas e fluxo de ar
+                calibrado entregam pressao sonora com controle.
+              </p>
+              <p>
+                Cada componente aparece como parte de um sistema unico:
+                potencia, resistencia e presenca.
+              </p>
+            </section>
+
+            <section class="story-scene scene-right" data-start="0.39" data-end="0.66">
+              <p class="eyebrow">Light Architecture</p>
+              <h2>Luz e potencia em sincronia.</h2>
+              <ul>
+                <li>Aneis RGB intensificam a energia visual da PartyBox.</li>
+                <li>Placas, cabos e controles trabalham em um fluxo integrado.</li>
+              </ul>
+            </section>
+
+            <section class="story-scene scene-left scene-low" data-start="0.62" data-end="0.86">
+              <p class="eyebrow">Acoustic System</p>
+              <h2>Grave fisico. Detalhe limpo.</h2>
+              <p>
+                Woofers, circuitos e estrutura interna preservam punch,
+                textura e amplitude mesmo quando o volume vira experiencia.
+              </p>
+            </section>
+
+            <section class="story-scene scene-center scene-cta" data-start="0.84" data-end="1">
+              <p class="eyebrow">Reassembled</p>
+              <h2>Desmonte a festa. Monte o momento.</h2>
+              <p>
+                JBL PartyBox. Engenharia visivel, energia impossivel de
+                ignorar.
+              </p>
+              <div class="cta-row">
+                <a class="primary-button" href="#buy">Experimente JBL PartyBox</a>
+                <a class="secondary-button" href="#specs">Ver especificacoes</a>
+              </div>
+            </section>
+          </article>
+        </div>
+      </section>
+
+      <section class="specs-band" id="specs" aria-label="Especificacoes">
+        <div class="section-inner">
+          <p class="eyebrow">Flagship Energy</p>
+          <h2>Uma PartyBox por dentro. Um palco por fora.</h2>
+          <div class="spec-grid">
+            <article>
+              <span>01</span>
+              <h3>Drivers expostos</h3>
+              <p>Arquitetura acustica revelada em camadas, do gabinete aos cones.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Fluxo de potencia</h3>
+              <p>Circuitos e cabos aparecem como linhas de energia em suspensao.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>LED RGB</h3>
+              <p>A assinatura luminosa da PartyBox vira detalhe premium, sem excesso.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="buy-band" id="buy" aria-label="Comprar JBL PartyBox">
+        <div class="buy-copy">
+          <p class="eyebrow">JBL PartyBox</p>
+          <h2>Potencia para transformar qualquer espaco.</h2>
+          <p>
+            Graves densos, luz pulsante e presenca fisica para noites que
+            pedem mais do que volume.
+          </p>
+          <a class="primary-button" href="#overview">Sentir a potencia</a>
+        </div>
+      </section>
+
+      <section class="credit-band" aria-label="Creditos do desenvolvedor">
+        <div class="section-inner">
+          <h2>Desenvolvido por sfidelisck</h2>
+          <p>
+            Projeto e design por <strong>sfidelisck</strong>. Conecte-se no Instagram:
+          </p>
+          <a class="credit-link" href="https://www.instagram.com/sfidelisck/" target="_blank" rel="noopener">
+            <span class="instagram-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+                <path d="M17.5 2h-11A4.5 4.5 0 0 0 2 6.5v11A4.5 4.5 0 0 0 6.5 22h11a4.5 4.5 0 0 0 4.5-4.5v-11A4.5 4.5 0 0 0 17.5 2Zm-5.5 5.5a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm5.75-.25a1 1 0 1 1 0 2 1 1 0 0 1 0-2Zm0 11.5a2.5 2.5 0 0 1-2.5 2.5h-6a2.5 2.5 0 0 1-2.5-2.5v-6a2.5 2.5 0 0 1 2.5-2.5h6a2.5 2.5 0 0 1 2.5 2.5v6Z" />
+              </svg>
+            </span>
+            instagram.com/sfidelisck
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
